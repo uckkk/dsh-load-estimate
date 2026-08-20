@@ -15,3 +15,7 @@ dsh plugin add github:uckkk/dsh-load-estimate
 ```bash
 dsh plugin add github:uckkk/dsh-load-estimate
 ```
+
+## 使用
+
+安装后在会话中调用该插件注册的工具即可。
